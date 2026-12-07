@@ -1,0 +1,4 @@
+iam-squeezer
+*.exe
+*.out
+.env
